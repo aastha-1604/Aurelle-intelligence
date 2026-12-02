@@ -1,0 +1,176 @@
+week_start,article_id,name,units_sold,predicted_units
+2026-09-28,JWL00001,Diamond Solitaire Ring,1,3.99
+2026-10-05,JWL00001,Diamond Solitaire Ring,7,5.03
+2026-10-12,JWL00001,Diamond Solitaire Ring,8,4.22
+2026-10-19,JWL00001,Diamond Solitaire Ring,4,5.19
+2026-10-26,JWL00001,Diamond Solitaire Ring,6,4.94
+2026-11-02,JWL00001,Diamond Solitaire Ring,3,5.32
+2026-11-09,JWL00001,Diamond Solitaire Ring,3,5.78
+2026-09-28,JWL00002,Classic Gold Necklace,3,2.52
+2026-10-05,JWL00002,Classic Gold Necklace,3,3.25
+2026-10-12,JWL00002,Classic Gold Necklace,1,3.31
+2026-10-19,JWL00002,Classic Gold Necklace,3,3.53
+2026-10-26,JWL00002,Classic Gold Necklace,5,3.38
+2026-11-02,JWL00002,Classic Gold Necklace,4,4.09
+2026-11-09,JWL00002,Classic Gold Necklace,1,4.33
+2026-09-28,JWL00003,Emerald Drop Earrings,4,4.43
+2026-10-05,JWL00003,Emerald Drop Earrings,9,4.73
+2026-10-12,JWL00003,Emerald Drop Earrings,7,4.65
+2026-10-19,JWL00003,Emerald Drop Earrings,8,5.18
+2026-10-26,JWL00003,Emerald Drop Earrings,5,5.01
+2026-11-02,JWL00003,Emerald Drop Earrings,6,5.99
+2026-11-09,JWL00003,Emerald Drop Earrings,7,6.29
+2026-09-28,JWL00004,Diamond Tennis Bracelet,5,3.2
+2026-10-05,JWL00004,Diamond Tennis Bracelet,5,3.53
+2026-10-12,JWL00004,Diamond Tennis Bracelet,3,3.9
+2026-10-19,JWL00004,Diamond Tennis Bracelet,1,4.04
+2026-10-26,JWL00004,Diamond Tennis Bracelet,2,4.14
+2026-11-02,JWL00004,Diamond Tennis Bracelet,1,4.63
+2026-11-09,JWL00004,Diamond Tennis Bracelet,1,5.4
+2026-09-28,JWL00005,Ruby Pendant,3,3.88
+2026-10-05,JWL00005,Ruby Pendant,3,5.23
+2026-10-12,JWL00005,Ruby Pendant,6,4.81
+2026-10-19,JWL00005,Ruby Pendant,2,5.07
+2026-10-26,JWL00005,Ruby Pendant,7,5.68
+2026-11-02,JWL00005,Ruby Pendant,2,5.22
+2026-11-09,JWL00005,Ruby Pendant,7,6.52
+2026-09-28,JWL00006,Traditional Gold Bangle,3,2.53
+2026-10-05,JWL00006,Traditional Gold Bangle,3,3.43
+2026-10-12,JWL00006,Traditional Gold Bangle,3,4.0
+2026-10-19,JWL00006,Traditional Gold Bangle,2,3.64
+2026-10-26,JWL00006,Traditional Gold Bangle,5,3.77
+2026-11-02,JWL00006,Traditional Gold Bangle,5,4.16
+2026-11-09,JWL00006,Traditional Gold Bangle,6,4.5
+2026-09-28,JWL00007,Sapphire Cocktail Ring,5,3.87
+2026-10-05,JWL00007,Sapphire Cocktail Ring,3,4.17
+2026-10-12,JWL00007,Sapphire Cocktail Ring,6,4.41
+2026-10-19,JWL00007,Sapphire Cocktail Ring,7,4.22
+2026-10-26,JWL00007,Sapphire Cocktail Ring,11,4.53
+2026-11-02,JWL00007,Sapphire Cocktail Ring,9,4.9
+2026-11-09,JWL00007,Sapphire Cocktail Ring,9,5.91
+2026-09-28,JWL00008,Pearl Drop Earrings,5,3.72
+2026-10-05,JWL00008,Pearl Drop Earrings,5,4.05
+2026-10-12,JWL00008,Pearl Drop Earrings,2,4.96
+2026-10-19,JWL00008,Pearl Drop Earrings,6,4.55
+2026-10-26,JWL00008,Pearl Drop Earrings,5,4.71
+2026-11-02,JWL00008,Pearl Drop Earrings,5,5.32
+2026-11-09,JWL00008,Pearl Drop Earrings,4,5.25
+2026-09-28,JWL00009,Diamond Choker,1,2.72
+2026-10-05,JWL00009,Diamond Choker,2,2.92
+2026-10-12,JWL00009,Diamond Choker,5,2.92
+2026-10-19,JWL00009,Diamond Choker,3,2.91
+2026-10-26,JWL00009,Diamond Choker,1,3.67
+2026-11-02,JWL00009,Diamond Choker,3,3.85
+2026-11-09,JWL00009,Diamond Choker,2,3.79
+2026-09-28,JWL00010,Rose Gold Bracelet,6,3.42
+2026-10-05,JWL00010,Rose Gold Bracelet,8,3.78
+2026-10-12,JWL00010,Rose Gold Bracelet,3,3.6
+2026-10-19,JWL00010,Rose Gold Bracelet,2,4.0
+2026-10-26,JWL00010,Rose Gold Bracelet,7,3.76
+2026-11-02,JWL00010,Rose Gold Bracelet,1,4.69
+2026-11-09,JWL00010,Rose Gold Bracelet,5,4.94
+2026-09-28,JWL00011,Emerald Pendant,4,3.1
+2026-10-05,JWL00011,Emerald Pendant,6,4.21
+2026-10-12,JWL00011,Emerald Pendant,5,3.94
+2026-10-19,JWL00011,Emerald Pendant,5,4.37
+2026-10-26,JWL00011,Emerald Pendant,4,4.34
+2026-11-02,JWL00011,Emerald Pendant,4,5.08
+2026-11-09,JWL00011,Emerald Pendant,6,5.6
+2026-09-28,JWL00012,Diamond Halo Ring,3,3.97
+2026-10-05,JWL00012,Diamond Halo Ring,8,5.22
+2026-10-12,JWL00012,Diamond Halo Ring,3,4.92
+2026-10-19,JWL00012,Diamond Halo Ring,10,5.2
+2026-10-26,JWL00012,Diamond Halo Ring,6,4.42
+2026-11-02,JWL00012,Diamond Halo Ring,9,5.96
+2026-11-09,JWL00012,Diamond Halo Ring,2,5.43
+2026-09-28,JWL00013,Gold Hoop Earrings,4,3.73
+2026-10-05,JWL00013,Gold Hoop Earrings,2,5.51
+2026-10-12,JWL00013,Gold Hoop Earrings,5,5.43
+2026-10-19,JWL00013,Gold Hoop Earrings,6,5.05
+2026-10-26,JWL00013,Gold Hoop Earrings,4,5.81
+2026-11-02,JWL00013,Gold Hoop Earrings,5,6.11
+2026-11-09,JWL00013,Gold Hoop Earrings,7,6.46
+2026-09-28,JWL00014,Ruby Necklace,2,2.68
+2026-10-05,JWL00014,Ruby Necklace,2,3.08
+2026-10-12,JWL00014,Ruby Necklace,2,3.14
+2026-10-19,JWL00014,Ruby Necklace,3,3.28
+2026-10-26,JWL00014,Ruby Necklace,3,3.31
+2026-11-02,JWL00014,Ruby Necklace,4,4.02
+2026-11-09,JWL00014,Ruby Necklace,2,4.06
+2026-09-28,JWL00015,Diamond Bangle,4,2.82
+2026-10-05,JWL00015,Diamond Bangle,4,3.3
+2026-10-12,JWL00015,Diamond Bangle,3,3.52
+2026-10-19,JWL00015,Diamond Bangle,2,3.65
+2026-10-26,JWL00015,Diamond Bangle,0,3.72
+2026-11-02,JWL00015,Diamond Bangle,2,4.36
+2026-11-09,JWL00015,Diamond Bangle,3,4.25
+2026-09-28,JWL00016,Pearl Necklace,1,2.36
+2026-10-05,JWL00016,Pearl Necklace,1,2.73
+2026-10-12,JWL00016,Pearl Necklace,1,2.85
+2026-10-19,JWL00016,Pearl Necklace,2,3.0
+2026-10-26,JWL00016,Pearl Necklace,3,3.05
+2026-11-02,JWL00016,Pearl Necklace,4,4.07
+2026-11-09,JWL00016,Pearl Necklace,5,3.8
+2026-09-28,JWL00017,Sapphire Pendant,1,4.14
+2026-10-05,JWL00017,Sapphire Pendant,5,4.85
+2026-10-12,JWL00017,Sapphire Pendant,3,4.52
+2026-10-19,JWL00017,Sapphire Pendant,8,5.06
+2026-10-26,JWL00017,Sapphire Pendant,5,4.98
+2026-11-02,JWL00017,Sapphire Pendant,2,6.33
+2026-11-09,JWL00017,Sapphire Pendant,4,6.27
+2026-09-28,JWL00018,Platinum Diamond Ring,3,5.53
+2026-10-05,JWL00018,Platinum Diamond Ring,2,5.46
+2026-10-12,JWL00018,Platinum Diamond Ring,1,5.5
+2026-10-19,JWL00018,Platinum Diamond Ring,7,5.61
+2026-10-26,JWL00018,Platinum Diamond Ring,1,5.73
+2026-11-02,JWL00018,Platinum Diamond Ring,3,6.67
+2026-11-09,JWL00018,Platinum Diamond Ring,7,6.12
+2026-09-28,JWL00019,Gold Chain,0,3.06
+2026-10-05,JWL00019,Gold Chain,5,4.42
+2026-10-12,JWL00019,Gold Chain,5,3.42
+2026-10-19,JWL00019,Gold Chain,11,4.37
+2026-10-26,JWL00019,Gold Chain,3,3.53
+2026-11-02,JWL00019,Gold Chain,4,5.11
+2026-11-09,JWL00019,Gold Chain,1,4.46
+2026-09-28,JWL00020,Diamond Stud Earrings,3,4.12
+2026-10-05,JWL00020,Diamond Stud Earrings,2,4.83
+2026-10-12,JWL00020,Diamond Stud Earrings,7,4.82
+2026-10-19,JWL00020,Diamond Stud Earrings,5,4.61
+2026-10-26,JWL00020,Diamond Stud Earrings,2,5.18
+2026-11-02,JWL00020,Diamond Stud Earrings,8,5.7
+2026-11-09,JWL00020,Diamond Stud Earrings,4,5.39
+2026-09-28,JWL00021,Emerald Bracelet,4,2.76
+2026-10-05,JWL00021,Emerald Bracelet,4,3.69
+2026-10-12,JWL00021,Emerald Bracelet,3,3.65
+2026-10-19,JWL00021,Emerald Bracelet,4,3.91
+2026-10-26,JWL00021,Emerald Bracelet,3,3.89
+2026-11-02,JWL00021,Emerald Bracelet,4,5.1
+2026-11-09,JWL00021,Emerald Bracelet,2,4.63
+2026-09-28,JWL00022,Ruby Cocktail Ring,6,4.18
+2026-10-05,JWL00022,Ruby Cocktail Ring,3,4.64
+2026-10-12,JWL00022,Ruby Cocktail Ring,4,5.01
+2026-10-19,JWL00022,Ruby Cocktail Ring,2,5.23
+2026-10-26,JWL00022,Ruby Cocktail Ring,1,5.12
+2026-11-02,JWL00022,Ruby Cocktail Ring,8,6.2
+2026-11-09,JWL00022,Ruby Cocktail Ring,7,5.29
+2026-09-28,JWL00023,Gold Pendant,5,3.46
+2026-10-05,JWL00023,Gold Pendant,4,3.9
+2026-10-12,JWL00023,Gold Pendant,5,4.18
+2026-10-19,JWL00023,Gold Pendant,1,4.14
+2026-10-26,JWL00023,Gold Pendant,3,4.47
+2026-11-02,JWL00023,Gold Pendant,2,4.7
+2026-11-09,JWL00023,Gold Pendant,4,5.09
+2026-09-28,JWL00024,Sapphire Earrings,4,4.4
+2026-10-05,JWL00024,Sapphire Earrings,9,4.06
+2026-10-12,JWL00024,Sapphire Earrings,3,4.05
+2026-10-19,JWL00024,Sapphire Earrings,6,4.74
+2026-10-26,JWL00024,Sapphire Earrings,8,4.18
+2026-11-02,JWL00024,Sapphire Earrings,3,5.13
+2026-11-09,JWL00024,Sapphire Earrings,6,5.5
+2026-09-28,JWL00025,Pearl Pendant,1,4.13
+2026-10-05,JWL00025,Pearl Pendant,5,4.69
+2026-10-12,JWL00025,Pearl Pendant,9,4.31
+2026-10-19,JWL00025,Pearl Pendant,12,4.57
+2026-10-26,JWL00025,Pearl Pendant,7,5.11
+2026-11-02,JWL00025,Pearl Pendant,9,6.28
+2026-11-09,JWL00025,Pearl Pendant,5,5.47

@@ -1,0 +1,62 @@
+{
+  "dataset_origin": "SIMULATED / SYNTHETIC 2026 \u2014 not observed sales",
+  "selected_model": "linear_regression_ridge",
+  "selection_criterion": "Lowest validation MAE",
+  "rows": 1025,
+  "train_rows": 725,
+  "validation_rows": 125,
+  "test_rows": 175,
+  "validation_metrics": {
+    "previous_week_baseline": {
+      "MAE": 1.92,
+      "RMSE": 2.605,
+      "R2": -0.601
+    },
+    "training_mean_baseline": {
+      "MAE": 1.581,
+      "RMSE": 2.072,
+      "R2": -0.014
+    },
+    "linear_regression_ridge": {
+      "MAE": 1.379,
+      "RMSE": 1.794,
+      "R2": 0.241
+    },
+    "decision_tree": {
+      "MAE": 1.723,
+      "RMSE": 2.243,
+      "R2": -0.187
+    },
+    "random_forest": {
+      "MAE": 1.452,
+      "RMSE": 1.891,
+      "R2": 0.156
+    },
+    "gradient_boosting": {
+      "MAE": 1.533,
+      "RMSE": 1.968,
+      "R2": 0.086
+    },
+    "hist_gradient_boosting": {
+      "MAE": 1.509,
+      "RMSE": 1.989,
+      "R2": 0.067
+    },
+    "xgboost": {
+      "MAE": 1.569,
+      "RMSE": 2.035,
+      "R2": 0.022
+    }
+  },
+  "test_metrics": {
+    "MAE": 1.822,
+    "RMSE": 2.298,
+    "R2": 0.096
+  },
+  "previous_week_test_metrics": {
+    "MAE": 2.269,
+    "RMSE": 2.921,
+    "R2": -0.46
+  },
+  "test_start": "2026-09-28"
+}
