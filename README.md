@@ -2,6 +2,8 @@
 
 Business analytics dashboard for jewellery inventory, sales, trends, and ML-assisted demand and restocking recommendations. Includes demo CSVs, browser-based CSV/Excel uploads, and a FastAPI service that returns precomputed forecasts from the included trained model and synthetic sales data. It is separate from the live RFID customer dashboard.
 
+## Deployed application: https://aurelle-intelligence.onrender.com
+
 ## Local development
 
 Backend (from `backend`): `python -m pip install -r requirements.txt`, then `python -m uvicorn main:app --host 127.0.0.1 --port 8002`.
